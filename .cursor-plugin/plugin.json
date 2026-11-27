@@ -1,0 +1,22 @@
+{
+  "name": "supervised-build",
+  "displayName": "Supervised Build",
+  "version": "0.1.0",
+  "description": "Phase-by-phase plan execution with a strict supervisor, fresh builder/fixer subagents, git audit, and session handoff.",
+  "author": {
+    "name": "iDharshan",
+    "url": "https://github.com/iDharshan"
+  },
+  "homepage": "https://github.com/iDharshan/supervised-build",
+  "license": "MIT",
+  "keywords": [
+    "supervised-build",
+    "plan",
+    "subagents",
+    "architecture",
+    "cursor"
+  ],
+  "repository": "https://github.com/iDharshan/supervised-build",
+  "skills": "./skills/supervised-build",
+  "agents": "./agents"
+}
